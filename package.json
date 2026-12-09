@@ -61,9 +61,5 @@
     "zaproxy": "^0.2.0"
   },
   "repository": "https://github.com/OWASP/NodejsGoat",
-  "license": "Apache 2.0",
-  "overrides": {
-    "minimist": "0.2.4",
-    "set-value": "2.0.1"
-  }
+  "license": "Apache 2.0"
 }
